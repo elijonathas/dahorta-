@@ -12,3 +12,8 @@ mkdir -p out
 javac -encoding UTF-8 -d out $(find src/main/java -name "*.java")
 java -cp out com.dahorta.MainDemo
 ```
+
+### Resumo das alterações
+- **Front-end (Cap. 05):** interface web de vitrine e montagem de comanda (`frontend-cap05`), servida localmente via HTTP (`python -m http.server 5173`).
+- **Padrões, arquitetura e persistência (Caps. 20–38):** evolução da base em Java (`src/main/java/com/dahorta`, `base/`, `docs/`, `web/`) e execução validada via `MainDemo`.
+- **Ambiente e execução rápida:** adição de `.gitignore` (evitando versionar `out/` e novos `*.class`), script `run.ps1` para compilação/execução (`.\run.ps1` e `.\run.ps1 -Front`) e marcação da tag `v1.0.0`.
