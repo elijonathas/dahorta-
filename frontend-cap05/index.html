@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DaHorta · Cardápio e Comanda Digital (Cap. 05)</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <header class="topo">
+    <div>
+      <h1>DaHorta · Comanda Digital</h1>
+      <p class="subtitulo">Vitrine do cardápio e montagem de comanda (Capítulo 05)</p>
+    </div>
+    <div class="status-api" id="status-api">Modo local / demo</div>
+  </header>
+
+  <main class="container">
+    <section class="painel-cardapio">
+      <div class="barra-filtros">
+        <h2>Cardápio do Dia</h2>
+        <div class="controles">
+          <input type="text" id="busca-nome" placeholder="Buscar prato ou ingrediente..." />
+          <button type="button" id="btn-recarregar">Atualizar</button>
+        </div>
+      </div>
+      <div id="lista-produtos" class="grid-produtos"></div>
+    </section>
+
+    <aside class="painel-comanda">
+      <h2>Comanda Atual</h2>
+      <ul id="itens-comanda" class="lista-comanda"></ul>
+      <div class="resumo-comanda">
+        <span>Total da comanda</span>
+        <strong id="total-comanda">R$ 0,00</strong>
+      </div>
+      <button type="button" id="btn-enviar-pedido" class="btn-primario">Confirmar Pedido</button>
+      <p id="mensagem-comanda" class="mensagem"></p>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
